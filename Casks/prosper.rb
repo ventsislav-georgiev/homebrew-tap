@@ -1,6 +1,6 @@
 cask "prosper" do
-  version "2.181.0"
-  sha256 "688654e6b57c53712cc8140300990c1d7110b9c6639cc9138a559971571c6afa"
+  version "2.182.0"
+  sha256 "56c885296085c314a02afb148ba7e4f8a0bee0055b7d912713d828383787d630"
 
   url "https://github.com/ventsislav-georgiev/prosper/releases/download/v#{version}/Prosper-#{version}.zip"
   name "Prosper"
