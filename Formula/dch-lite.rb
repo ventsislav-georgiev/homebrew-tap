@@ -8,16 +8,16 @@
 class DchLite < Formula
   desc "Detachable terminal session manager (lite: no terminal mirror)"
   homepage "https://github.com/ventsislav-georgiev/dch"
-  url "https://github.com/ventsislav-georgiev/dch/archive/refs/tags/v1.270.0.tar.gz"
-  sha256 "e73405cfd4354760cd6247a7a057f5a56ea2375b56354c11c44dedbc5a010c9d"
+  url "https://github.com/ventsislav-georgiev/dch/archive/refs/tags/v1.271.0.tar.gz"
+  sha256 "05b4f70b511da7c0997a99c4a9b7ea2697df6ef8dca4a4df23dabf9489c475ab"
   license "GPL-2.0-or-later"
 
   bottle do
-    root_url "https://github.com/ventsislav-georgiev/dch/releases/download/v1.270.0"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma: "99a94287ef8c1be6fbf60044e92abaa5bb05cd80cea55e145239f0d0c5b8df22"
-    sha256 cellar: :any_skip_relocation, sonoma: "9cb83cbf61196db481646570641da12706df2fdb1336710a2937473033ff703a"
-    sha256 cellar: :any_skip_relocation, arm64_linux: "6829e4140a05304be9ffef0644eebea6148110b9f38b00309aa7f670a1d89fbf"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "da0a8dc082c066c709669335939ab00dded74b7d4c860b26222bfc87947618ff"
+    root_url "https://github.com/ventsislav-georgiev/dch/releases/download/v1.271.0"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma: "5e3d5211e56b6a94b01d113e8751cbfadb71cd9ee92790eb4ae4a3a96019b431"
+    sha256 cellar: :any_skip_relocation, sonoma: "05ec1d707e3913acea0146dd4a6a956557dd0406aae9e99ab84dbd9df7ba26cd"
+    sha256 cellar: :any_skip_relocation, arm64_linux: "fccc018e1901788d48a9adaad5529354be3d9721d176954c076e7a0a2273e9bf"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "394f7833928c7489acbd023093721f08cc4881b387eda088786c1f76e5a21fd4"
   end
 
   # Bottle tags do not encode glibc: build from source below 2.17.
