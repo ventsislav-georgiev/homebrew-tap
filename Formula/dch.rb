@@ -5,16 +5,16 @@
 class Dch < Formula
   desc "Detachable terminal sessions with a headless agent API"
   homepage "https://github.com/ventsislav-georgiev/dch"
-  url "https://github.com/ventsislav-georgiev/dch/archive/refs/tags/v1.288.0.tar.gz"
-  sha256 "97da00495ec30f7f484ed3cdf12f30c7cddd4badef74d94a3c22807a70440542"
+  url "https://github.com/ventsislav-georgiev/dch/archive/refs/tags/v1.289.0.tar.gz"
+  sha256 "4520bda586ff738964e94eab2ba78fc241ca984aed1e42e6308074413d3bb577"
   license "GPL-2.0-or-later"
 
   bottle do
-    root_url "https://github.com/ventsislav-georgiev/dch/releases/download/v1.288.0"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma: "d81a10108d309f034791ff84d4109b657c5d1a32b5043ca327dbe6ddfbce18cc"
-    sha256 cellar: :any_skip_relocation, sonoma: "a4ac8c4d9bba0a427036dccc0c9a12502e6679f1c7b6574dfea9fbb81957d7e7"
-    sha256 cellar: :any_skip_relocation, arm64_linux: "6cef67c98651b03da2ba41753b6f5e0ac366896cae82815674619ef2b056fe44"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "01d283411d79bd600c010130e1463639f8544b03548c2f0c7f1f7043a81a1f74"
+    root_url "https://github.com/ventsislav-georgiev/dch/releases/download/v1.289.0"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma: "20d9734342e64667be60187c1f26aca53e8e673175560e8477c055fef124caa5"
+    sha256 cellar: :any_skip_relocation, sonoma: "95beed109b4763e8b466c52500e6db3f63d53f87aac19ed9962b338264add8be"
+    sha256 cellar: :any_skip_relocation, arm64_linux: "4eae3545d74d0cc8420c7cb205e0eced268aa5a8999679c71231993db71b9beb"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "9440434f87c4386429348ee2bc7d522c8291a1a4bab8040413e8d7783e018aec"
   end
 
   # Bottle tags do not encode glibc: build from source below 2.28.
