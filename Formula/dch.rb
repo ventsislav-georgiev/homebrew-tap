@@ -11,6 +11,7 @@ class Dch < Formula
 
   bottle do
     root_url "https://github.com/ventsislav-georgiev/dch/releases/download/v1.302.0"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma: "55b3c34ca8786eb7ec846f704de40140dda27c9dc5a929493045316f73438b60"
     sha256 cellar: :any_skip_relocation, sonoma: "c993e74821056383e47afead5a951bb625c04c9e036e8f79650253859f9a70c2"
     sha256 cellar: :any_skip_relocation, arm64_linux: "3231750ffe18eb7181262b0d31cd73b55911fabc2068599be2c8d32504eb3e0c"
     sha256 cellar: :any_skip_relocation, x86_64_linux: "7e58bcb87f5c3b7ce84d2018cc1da28286eb979d38ef5045dbae06201695aaa1"
